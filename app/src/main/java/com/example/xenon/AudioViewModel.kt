@@ -9,15 +9,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 
-// 1. Unified Data Model - Ensure this matches the properties expected by your UI
-data class AudioTrack(
-    val id: Long,        // Critical for Album Art fetching
-    val title: String,
-    val artist: String,
-    val album: String,   // Added to prevent 'Unresolved reference: album'
-    val path: String
-)
-
 class AudioViewModel(application: Application) : AndroidViewModel(application) {
 
     private val _allTracks = MutableStateFlow<List<AudioTrack>>(emptyList())

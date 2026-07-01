@@ -132,6 +132,7 @@ fun FullPlayerScreen(viewModel: AudioViewModel, onClose: () -> Unit) {
         modifier = Modifier
             .fillMaxSize()
             .background(Color(0xFF131313))
+            .systemBarsPadding() // <-- This stops the volume slider from getting cut off
             .padding(horizontal = 24.dp)
     ) {
         Column(

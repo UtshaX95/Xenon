@@ -53,7 +53,6 @@ dependencies {
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
-    implementation("androidx.lifecycle.runtime:lifecycle-runtime-ktx:2.8.3")
 
     // Icons + Coil
     implementation("androidx.compose.material:material-icons-extended")
